@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ewe Lose</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Herd your sheep faster than a pup that has never seen one. Every night it practises.">
+<meta name="claude:search" content="Ewe Lose, a sheepdog trials game. You herd twelve sheep into a pen while an AI pup next door learns to herd its own, from nothing, in the browser. Two green fields, stone walls and hills, with a night of practice between trials.">
+<meta property="og:title" content="Ewe Lose">
+<meta property="og:description" content="Herd your sheep faster than a pup that has never seen one. Every night it practises.">
+<meta property="og:image" content="https://ayazai.github.io/ewe-lose/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="title">
+<canvas id="view" aria-label="Two fields. Your dog and flock, and the pup with its own."></canvas>
+<header>
+  <div class="tag red"><span id="meName">You</span><b id="you">0/12</b></div>
+  <div id="clock"><b id="time">45</b><div id="days"></div></div>
+  <div class="tag gold"><span>The pup</span><b id="pup">0/12</b></div>
+</header>
+<div id="intro" hidden><h2 id="trial"></h2><p id="prep"></p></div>
+<p id="say" aria-live="polite"></p>
+<section id="card"><h1 id="title">Ewe Lose</h1><p id="text"></p><div><button id="go"></button><button id="alt"></button></div></section>
+<div id="night"><h2 id="nightTitle"></h2><p id="nightText"></p></div>
+<button id="mute" aria-pressed="false">Sound on</button>
+<script src="ewe-lose.js"></script>
+</body>
+</html>

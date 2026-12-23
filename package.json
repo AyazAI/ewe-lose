@@ -1,0 +1,17 @@
+{
+  "name": "ewe-lose",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node test/test.js",
+    "measure": "node test/measure.js"
+  },
+  "dependencies": {
+    "@fontsource/caprasimo": "^5.3.1",
+    "@fontsource/hanken-grotesk": "^5.3.1",
+    "esbuild": "^0.28.2"
+  }
+}
